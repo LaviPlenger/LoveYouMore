@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Untuk Rafika Zahra ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Caveat&display=swap" rel="stylesheet">
+<style>
+:root{--pk:#ffd6e4;--pk2:#ff9ebd;--rose:#e8527c;--wine:#7a1031;--gold:#d4a85a;--cream:#fff7fa;--lav:#d9c2f0;--glass:rgba(255,255,255,.45)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cormorant Garamond',Georgia,serif;color:var(--wine);background:linear-gradient(160deg,#ffe3ee,#ffc9dc 45%,#e3cdf5);background-attachment:fixed;overflow-x:hidden;font-size:19px;line-height:1.6}
+body.lock{overflow:hidden;height:100vh}
+h1,h2,.script{font-family:'Great Vibes','Brush Script MT',cursive;font-weight:400;line-height:1.15}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:1;width:100%;height:100%}
+section{position:relative;z-index:2;min-height:100vh;padding:clamp(70px,10vh,110px) 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.glass{background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.75);border-radius:28px;box-shadow:0 10px 40px rgba(232,82,124,.2),inset 0 0 30px rgba(255,255,255,.35)}
+.title{font-size:clamp(2.6rem,9vw,4.6rem);color:var(--rose);text-shadow:0 0 22px rgba(255,255,255,.9),0 4px 18px rgba(232,82,124,.3);margin-bottom:.5em}
+.btn{font:600 1.05rem 'Cormorant Garamond',serif;letter-spacing:.04em;cursor:pointer;border:0;color:#fff;padding:15px 34px;border-radius:60px;background:linear-gradient(135deg,var(--rose),#b8305a);box-shadow:0 8px 26px rgba(184,48,90,.45),0 0 0 2px rgba(212,168,90,.7) inset;transition:.3s}
+.btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 12px 34px rgba(184,48,90,.55),0 0 24px rgba(255,200,120,.7)}
+.btn:active{transform:scale(.97)}
+.btn.alt{background:linear-gradient(135deg,#fff,#ffe1ec);color:var(--wine)}
+#main{display:none}
+/* opening */
+#open{z-index:5;min-height:100vh}
+#open h1{font-size:clamp(3rem,12vw,6rem);color:var(--rose);text-shadow:0 0 30px #fff,0 6px 24px rgba(232,82,124,.35);animation:glow 3s ease-in-out infinite alternate}
+#open .sub{font-size:clamp(.9rem,3vw,1.1rem);letter-spacing:.3em;text-transform:uppercase;color:var(--wine);opacity:.8;margin-bottom:18px}
+#open p.msg{max-width:480px;margin:10px 0 34px;font-style:italic;font-size:1.3rem}
+.ring{position:absolute;width:min(90vw,560px);aspect-ratio:1;border-radius:50%;border:1px solid rgba(212,168,90,.55);animation:spin 40s linear infinite;z-index:-1}
+.ring.r2{width:min(70vw,420px);animation-direction:reverse;border-style:dashed}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes glow{from{filter:drop-shadow(0 0 4px #fff)}to{filter:drop-shadow(0 0 16px #ffb3cb)}}
+#veil{position:fixed;inset:0;z-index:50;pointer-events:none;background:radial-gradient(circle at var(--x,50%) var(--y,50%),#fff 0,var(--pk2) 40%,var(--wine) 100%);clip-path:circle(0 at var(--x,50%) var(--y,50%));transition:clip-path 1s ease-in}
+#veil.go{clip-path:circle(150% at var(--x,50%) var(--y,50%))}
+#veil.out{opacity:0;transition:opacity 1.2s}
+/* reveal */
+.rv{opacity:0;transform:translateY(30px) scale(.97);transition:opacity 1.1s ease,transform 1.1s ease}
+.rv.in{opacity:1;transform:none}
+/* message */
+#pesan .glass{max-width:640px;padding:clamp(28px,6vw,54px)}
+#type{font-size:clamp(1.25rem,4.4vw,1.6rem);min-height:11em;text-align:left;font-style:italic}
+#type::after{content:'|';color:var(--rose);animation:blink .8s steps(1) infinite}
+#type.done::after{content:''}
+@keyframes blink{50%{opacity:0}}
+.heart{font-size:78px;display:inline-block;animation:beat 1.2s ease-in-out infinite;filter:drop-shadow(0 0 18px rgba(232,82,124,.7));margin-top:26px;cursor:pointer}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1.05)}45%{transform:scale(1.3)}}
+/* reasons */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;max-width:1000px;width:100%}
+.card{padding:26px 22px;perspective:700px;position:relative;transition:transform .4s,box-shadow .4s;opacity:0;transform:translateY(40px) rotate(var(--r,0deg))}
+.card.in{opacity:1;transform:rotate(var(--r,0deg));transition:opacity .9s var(--d,0s),transform .9s var(--d,0s)}
+.card.in:hover{transform:translateY(-8px) rotate(0);box-shadow:0 18px 44px rgba(232,82,124,.35),0 0 24px rgba(255,220,150,.6)}
+.card .no{font-family:'Great Vibes';font-size:2.4rem;color:var(--gold);display:block}
+/* gallery */
+.album{display:flex;flex-wrap:wrap;justify-content:center;gap:34px 28px;max-width:1050px}
+.pol{width:min(260px,82vw);background:#fff;padding:14px 14px 18px;box-shadow:0 12px 30px rgba(122,16,49,.25);transform:rotate(var(--r));transition:.5s;position:relative;opacity:0}
+.pol.in{opacity:1}
+.pol:hover{transform:rotate(0) scale(1.05) translateY(-6px);z-index:3}
+.pol::before{content:'';position:absolute;top:-14px;left:50%;width:84px;height:26px;margin-left:-42px;background:rgba(255,190,210,.7);transform:rotate(-3deg)}
+.ph{aspect-ratio:1;background:linear-gradient(135deg,#ffe9f1,#f0e0fa);display:flex;align-items:center;justify-content:center;flex-direction:column;cursor:pointer;overflow:hidden;color:var(--rose);font-size:1rem;gap:6px}
+.ph b{font-size:2.2rem}
+.ph img{width:100%;height:100%;object-fit:cover}
+.cap{font-family:'Caveat',cursive;font-size:1.25rem;margin-top:10px;min-height:3.4em;outline:0;text-align:left;line-height:1.25}
+.dt{font-family:'Caveat',cursive;font-size:1.1rem;color:var(--rose);text-align:right;outline:0}
+[contenteditable]:empty::before{content:attr(data-p);opacity:.45}
+.hint{font-size:.95rem;opacity:.7;margin-bottom:26px;font-style:italic}
+/* letter */
+#env{position:relative;width:min(320px,86vw);height:210px;cursor:pointer;transition:transform .5s}
+#env:hover{transform:scale(1.04) rotate(-1deg)}
+#env .body{position:absolute;inset:0;background:linear-gradient(135deg,#ff9ebd,#f27ca1);border-radius:6px 6px 14px 14px;box-shadow:0 14px 34px rgba(184,48,90,.45)}
+#env .body::before,#env .body::after{content:'';position:absolute;bottom:0;width:50%;height:100%;background:linear-gradient(to top right,rgba(255,255,255,.18),transparent 55%)}
+#env .body::before{left:0;clip-path:polygon(0 0,100% 100%,0 100%)}#env .body::after{right:0;clip-path:polygon(100% 0,100% 100%,0 100%);transform:scaleX(1)}
+#env .flap{position:absolute;top:0;left:0;width:100%;height:60%;background:linear-gradient(#ffb3cb,#f27ca1);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:3;border-radius:6px 6px 0 0}
+#env.open .flap{transform:rotateX(180deg);z-index:0}
+#env .seal{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:2.2rem;z-index:4;transition:.5s;animation:beat 1.6s infinite;filter:drop-shadow(0 2px 6px rgba(122,16,49,.5))}
+#env.open .seal{opacity:0}
+#env .tx{position:absolute;bottom:-52px;width:100%;font-family:'Great Vibes';font-size:1.9rem;color:var(--rose)}
+#env.open{transform:translateY(-10px)}
+#letter{max-height:0;overflow:hidden;opacity:0;width:min(640px,94vw);transition:max-height 2.2s ease,opacity 1.2s;margin-top:70px}
+#letter.show{max-height:2600px;opacity:1}
+#letter .paper{background:linear-gradient(#fffdf8,#fff3f6);padding:clamp(28px,6vw,56px);border-radius:6px;text-align:left;box-shadow:0 18px 50px rgba(122,16,49,.3);border-top:6px solid var(--gold);font-size:1.25rem}
+#letter p{margin-bottom:1.1em}
+#letter .sign{font-family:'Great Vibes';font-size:2.3rem;color:var(--rose);text-align:center;margin:20px 0 0}
+/* counter */
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:640px;width:100%;margin:26px 0}
+.cd div{padding:20px 6px}
+.cd b{display:block;font-family:'Cormorant Garamond';font-size:clamp(2rem,9vw,3.4rem);font-weight:600;color:var(--rose);line-height:1}
+.cd span{font-size:.95rem}
+input[type=date]{font:inherit;padding:10px 16px;border-radius:30px;border:1px solid var(--gold);background:rgba(255,255,255,.7);color:var(--wine)}
+/* finale */
+#final{background:linear-gradient(#0d0a2a,#2a1244 55%,#5b1c4f);color:#fff;overflow:hidden;min-height:110vh}
+#sky{position:absolute;inset:0;width:100%;height:100%}
+#final .in2{position:relative;z-index:3;max-width:680px}
+#final h2{font-size:clamp(2.2rem,8vw,3.6rem);color:#ffd9e6;text-shadow:0 0 24px #ff7aa8;margin:20px 0}
+#final .q{font-size:clamp(1.3rem,4.5vw,1.8rem);font-style:italic;margin-bottom:12px}
+.btns{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+#yay{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(20,5,35,.55);backdrop-filter:blur(4px);text-align:center}
+#yay .glass{padding:36px 26px;max-width:560px;background:rgba(255,255,255,.88);animation:pop .8s cubic-bezier(.2,1.5,.4,1)}
+#yay h3{font-family:'Great Vibes';font-size:clamp(2.2rem,8vw,3.2rem);color:var(--rose);margin-bottom:10px}
+@keyframes pop{from{transform:scale(.3);opacity:0}}
+#fw{position:fixed;inset:0;z-index:61;pointer-events:none;width:100%;height:100%}
+/* music */
+#mp{position:fixed;z-index:70;right:12px;top:calc(12px + env(safe-area-inset-top,0px));display:none;align-items:center;gap:10px;padding:8px 16px 8px 8px;border-radius:50px;font-size:.95rem}
+#mp button{width:40px;height:40px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--rose),#b8305a);color:#fff;font-size:1rem;cursor:pointer;box-shadow:0 0 0 2px var(--gold) inset}
+#mp.on button{animation:spin 6s linear infinite}
+#mp small{display:block;line-height:1.1;opacity:.7}
+.eq{display:flex;gap:2px;align-items:flex-end;height:16px}.eq i{width:3px;background:var(--rose);height:4px;transition:.2s}
+#mp.on .eq i{animation:eq .8s infinite alternate}#mp.on .eq i:nth-child(2){animation-delay:.2s}#mp.on .eq i:nth-child(3){animation-delay:.4s}
+@keyframes eq{to{height:16px}}
+@media(max-width:480px){.cd{gap:6px}#mp small{display:none}body{font-size:18px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+</style></head>
+<body class="lock">
+<canvas id="fx"></canvas><div id="veil"></div>
+<div id="mp" class="glass"><button id="mbtn" aria-label="Putar musik">▶</button><div><small>Musik untukmu</small><span id="mt">Putar musik</span></div><div class="eq"><i></i><i></i><i></i></div></div>
+<audio id="aud" src="musik.mp3" loop preload="none"></audio>
+
+<section id="open">
+ <div class="ring"></div><div class="ring r2"></div>
+ <div class="sub">Untuk Perempuan Terindahku</div>
+ <h1>Hai, Sayangku<br>Rafika Zahra ❤️</h1>
+ <p class="msg">Aku punya sesuatu yang spesial untuk seseorang yang begitu berarti dalam hidupku.</p>
+ <button class="btn" id="openBtn">Buka Hadiah Cintaku 🎁</button>
+</section>
+
+<div id="main">
+<section id="pesan"><div class="glass rv"><h2 class="title" style="font-size:clamp(2.2rem,7vw,3.4rem)">Pesan Dari Hatiku</h2><p id="type"></p><div class="heart" id="hb">❤️</div></div></section>
+
+<section id="alasan"><h2 class="title rv">Alasan Aku Mencintaimu</h2><div class="grid" id="reasons"></div></section>
+
+<section id="galeri"><h2 class="title rv">Galeri Kenangan Kita</h2>
+ <p class="hint rv">Ketuk kotak foto untuk memasukkan foto kalian, lalu tulis cerita & tanggalnya.</p><div class="album" id="album"></div></section>
+
+<section id="surat"><h2 class="title rv">Surat Cinta</h2>
+ <div id="env" class="rv"><div class="body"></div><div class="flap"></div><div class="seal">💌</div><div class="tx">Ada Surat Khusus Untukmu</div></div>
+ <div id="letter"><div class="paper">
+ <p>Untuk Rafika Zahra, perempuan yang selalu punya tempat paling istimewa di hatiku.</p>
+ <p>Jika suatu hari kamu merasa tidak cukup baik, ingatlah bahwa di mataku kamu selalu berharga. Jika suatu hari kamu merasa lelah, datanglah kepadaku. Aku mungkin tidak selalu punya solusi untuk semua masalahmu, tetapi aku ingin selalu ada untuk mendengarkanmu.</p>
+ <p>Aku tidak menjanjikan bahwa hubungan kita akan selalu dipenuhi kebahagiaan. Namun, aku ingin berjanji untuk terus belajar memahami, menghargai, menjaga, dan mencintaimu.</p>
+ <p>Aku ingin menjadi alasan kamu tersenyum, bukan alasan kamu menangis. Aku ingin menjadi tempat ternyamanmu, bukan seseorang yang membuatmu merasa sendirian.</p>
+ <p>Terima kasih sudah hadir dalam hidupku, Rafika. Jika aku diberi kesempatan untuk mengulang waktu, aku tetap ingin menemukanmu dan mengenalmu sekali lagi.</p>
+ <div class="sign">I LOVE YOU, RAFIKA ZAHRA. ❤️</div></div></div></section>
+
+<section id="waktu"><h2 class="title rv">Waktu Cinta Kita</h2>
+ <p class="rv" style="font-size:1.3rem;font-style:italic">Setiap detik bersamamu adalah sesuatu yang berharga.</p>
+ <div class="cd rv"><div class="glass"><b id="cd">0</b><span>Hari</span></div><div class="glass"><b id="ch">0</b><span>Jam</span></div><div class="glass"><b id="cm">0</b><span>Menit</span></div><div class="glass"><b id="cs">0</b><span>Detik</span></div></div>
+ <label class="rv">Tanggal jadian kita: <input type="date" id="since"></label></section>
+
+<section id="final"><canvas id="sky"></canvas>
+ <div class="in2"><div class="script rv" style="font-size:3rem">✨</div>
+ <p class="q rv">Jika aku boleh memilih satu orang untuk terus aku perjuangkan, aku akan tetap memilih kamu, Rafika Zahra.</p>
+ <h2 class="rv">Will You Stay With Me, Forever? ❤️</h2>
+ <div class="btns rv"><button class="btn" id="b1">I LOVE YOU ❤️</button><button class="btn alt" id="b2">OF COURSE, SAYANG 🥺</button></div></div></section>
+</div>
+
+<div id="yay"><div class="glass"><h3>YAY! 🎉</h3><p style="font-size:1.35rem">Kamu adalah salah satu hal terindah yang pernah terjadi dalam hidupku. Aku sayang kamu, Rafika Zahra! ❤️</p><br><button class="btn" id="close">Tutup 💗</button></div></div>
+<canvas id="fw"></canvas>
+
+<script>
+const $=s=>document.querySelector(s),rnd=(a,b)=>Math.random()*(b-a)+a;
+const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},load=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+/* ===== floating particles (hearts, sakura, rose petals) ===== */
+const fx=$('#fx'),c=fx.getContext('2d');let W,H,P=[];
+function rs(){W=fx.width=innerWidth;H=fx.height=innerHeight}addEventListener('resize',rs);rs();
+const kinds=['❤','💗','🌸','💕','🌹','🌸'];
+function mk(top){return{x:rnd(0,W),y:top?-30:rnd(-H,H),s:rnd(12,26),v:rnd(.4,1.3),w:rnd(0,6),a:rnd(.4,.9),r:rnd(0,6),k:kinds[Math.floor(rnd(0,kinds.length))]}}
+for(let i=0;i<(innerWidth<600?26:44);i++)P.push(mk());
+(function loop(){c.clearRect(0,0,W,H);for(const p of P){p.y+=p.v;p.w+=.015;p.x+=Math.sin(p.w)*.7;p.r+=.01;
+ if(p.y>H+30)Object.assign(p,mk(1));c.save();c.globalAlpha=p.a;c.translate(p.x,p.y);c.rotate(Math.sin(p.r)*.5);c.font=p.s+'px serif';c.fillText(p.k,0,0);c.restore()}requestAnimationFrame(loop)})();
+/* ===== open gift ===== */
+$('#openBtn').onclick=e=>{
+ const v=$('#veil');v.style.setProperty('--x',e.clientX+'px');v.style.setProperty('--y',e.clientY+'px');v.classList.add('go');
+ $('#mp').style.display='flex';
+ setTimeout(()=>{$('#open').style.display='none';$('#main').style.display='block';document.body.classList.remove('lock');scrollTo(0,0);v.classList.add('out');obs();},1100);
+ setTimeout(()=>{v.classList.remove('go','out')},2400);
+};
+/* ===== reveal + typing ===== */
+const MSG="Rafika Zahra, mungkin aku bukan seseorang yang sempurna. Tetapi sejak kamu hadir, ada banyak hal yang membuat hidupku terasa lebih indah. Aku tidak tahu bagaimana masa depan akan berjalan, tetapi aku tahu satu hal: aku ingin kamu menjadi bagian dari setiap cerita indah yang akan aku tulis.";
+let typed=0;function typeIt(){if(typed)return;typed=1;const el=$('#type');let i=0;(function t(){el.textContent=MSG.slice(0,++i);if(i<MSG.length)setTimeout(t,45);else el.classList.add('done')})()}
+function obs(){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');if(e.target.closest('#pesan'))typeIt();}}),{threshold:.25});
+ document.querySelectorAll('.rv,.card,.pol').forEach(el=>io.observe(el));}
+/* ===== reasons ===== */
+const R=["Karena senyummu selalu berhasil membuat hariku lebih indah.","Karena suaramu adalah salah satu hal yang paling aku rindukan.","Karena kamu membuat hal sederhana terasa istimewa.","Karena aku nyaman menjadi diriku sendiri saat bersamamu.","Karena kamu selalu punya tempat spesial di hatiku.","Karena aku ingin melihatmu bahagia.","Karena kekuranganmu tidak membuatku berhenti mencintaimu.","Karena aku ingin tumbuh dan belajar bersamamu.","Karena kamu adalah salah satu doa terbaik yang pernah aku miliki.","Karena kamu adalah Rafika Zahra, dan tidak ada yang bisa menggantikanmu."];
+$('#reasons').innerHTML=R.map((t,i)=>`<div class="card glass" style="--r:${[-1.5,1,-.5,1.5][i%4]}deg;--d:${(i%3)*.15}s"><span class="no">${i+1}</span>${t}</div>`).join('');
+/* ===== gallery ===== */
+const DEF=["Pertemuan pertama kita","Hari yang tak terlupakan","Tertawa bersamamu","Momen favoritku","Petualangan kecil kita","Untuk kenangan selanjutnya"];
+$('#album').innerHTML=DEF.map((d,i)=>`<div class="pol" style="--r:${[-4,3,-2,4,-3,2][i]}deg" data-i="${i}"><div class="ph"><b>📷</b>Tambah foto</div><div class="cap" contenteditable data-p="${d}…"></div><div class="dt" contenteditable data-p="Tanggal kenangan"></div><input type="file" accept="image/*" hidden></div>`).join('');
+document.querySelectorAll('.pol').forEach(p=>{const i=p.dataset.i,ph=p.querySelector('.ph'),f=p.querySelector('input'),cap=p.querySelector('.cap'),dt=p.querySelector('.dt');
+ const img=load('img'+i);if(img)ph.innerHTML=`<img src="${img}" alt="Kenangan">`;cap.textContent=load('cap'+i)||'';dt.textContent=load('dt'+i)||'';
+ ph.onclick=()=>f.click();
+ f.onchange=()=>{const file=f.files[0];if(!file)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,700/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*s;cv.height=im.height*s;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);const u=cv.toDataURL('image/jpeg',.8);ph.innerHTML=`<img src="${u}" alt="Kenangan">`;save('img'+i,u)};im.src=r.result};r.readAsDataURL(file)};
+ cap.oninput=()=>save('cap'+i,cap.textContent);dt.oninput=()=>save('dt'+i,dt.textContent);});
+/* ===== letter ===== */
+$('#env').onclick=()=>{$('#env').classList.add('open');setTimeout(()=>{$('#letter').classList.add('show');setTimeout(()=>$('#letter').scrollIntoView({behavior:'smooth',block:'start'}),500)},700)};
+/* ===== counter ===== */
+const inp=$('#since');inp.value=load('since')||'2025-01-01';inp.onchange=()=>{save('since',inp.value);tick()};
+function tick(){const d=new Date(inp.value+'T00:00:00');let s=Math.max(0,Math.floor((Date.now()-d)/1000));
+ $('#cd').textContent=Math.floor(s/86400);$('#ch').textContent=Math.floor(s%86400/3600);$('#cm').textContent=Math.floor(s%3600/60);$('#cs').textContent=s%60}
+setInterval(tick,1000);tick();
+/* ===== night sky ===== */
+const sky=$('#sky'),sc=sky.getContext('2d');let stars=[],fl=[];
+function rsky(){const r=$('#final').getBoundingClientRect();sky.width=r.width;sky.height=r.height;stars=Array.from({length:130},()=>({x:rnd(0,sky.width),y:rnd(0,sky.height),r:rnd(.4,1.8),t:rnd(0,6)}))}
+addEventListener('resize',()=>{if($('#main').style.display=='block')rsky()});
+setTimeout(()=>{rsky()},0);new ResizeObserver(()=>rsky()).observe($('#final'));
+(function sl(){sc.clearRect(0,0,sky.width,sky.height);for(const s of stars){s.t+=.03;sc.globalAlpha=.4+.6*Math.abs(Math.sin(s.t));sc.fillStyle='#fff';sc.beginPath();sc.arc(s.x,s.y,s.r,0,7);sc.fill()}
+ if(Math.random()<.05)fl.push({x:rnd(0,sky.width),y:-20,k:['🌸','❤','🌹','💗'][Math.floor(rnd(0,4))],v:rnd(.6,1.6),w:rnd(0,6),s:rnd(14,26)});
+ sc.globalAlpha=.9;fl=fl.filter(f=>{f.y+=f.v;f.w+=.02;f.x+=Math.sin(f.w);sc.font=f.s+'px serif';sc.fillText(f.k,f.x,f.y);return f.y<sky.height+30});requestAnimationFrame(sl)})();
+/* ===== fireworks + heart rain ===== */
+const fw=$('#fw'),fc=fw.getContext('2d');let sp=[],rain=[],on=0;
+function rf(){fw.width=innerWidth;fw.height=innerHeight}addEventListener('resize',rf);rf();
+function boom(){const x=rnd(.15,.85)*fw.width,y=rnd(.1,.5)*fw.height,h=rnd(300,360);for(let i=0;i<70;i++){const a=i/70*6.283,v=rnd(2,6);sp.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,h})}}
+function fl2(){fc.clearRect(0,0,fw.width,fw.height);
+ sp=sp.filter(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.06;p.vx*=.985;p.l-=.013;fc.fillStyle=`hsla(${p.h},100%,70%,${p.l})`;fc.beginPath();fc.arc(p.x,p.y,2.4,0,7);fc.fill();return p.l>0});
+ rain=rain.filter(r=>{r.y+=r.v;fc.globalAlpha=.9;fc.font=r.s+'px serif';fc.fillText('❤️',r.x,r.y);fc.globalAlpha=1;return r.y<fw.height+30});
+ if(on){if(Math.random()<.06)boom();if(Math.random()<.35)rain.push({x:rnd(0,fw.width),y:-20,v:rnd(2,5),s:rnd(16,34)})}
+ requestAnimationFrame(fl2)}fl2();
+function yes(){on=1;$('#yay').style.display='flex';for(let i=0;i<4;i++)setTimeout(boom,i*250);chord()}
+$('#b1').onclick=yes;$('#b2').onclick=yes;
+$('#close').onclick=()=>{$('#yay').style.display='none';setTimeout(()=>on=0,6000)};
+$('#hb').onclick=()=>{for(let i=0;i<14;i++)rain.push({x:rnd(.2,.8)*fw.width,y:rnd(.3,.6)*fw.height,v:rnd(-3,-1),s:rnd(18,30)})};
+/* ===== music: musik.mp3 if present, otherwise soft synthesized piano-like melody ===== */
+let ac,mg,timer,playing=0,useSynth=0,step=0;
+const NOTE=n=>440*Math.pow(2,(n-69)/12);
+const CH=[[60,64,67,71],[57,60,64,69],[53,57,60,64],[55,59,62,67]];
+function pluck(n,t,d,g){const o=ac.createOscillator(),e=ac.createGain();o.type='triangle';o.frequency.value=NOTE(n);e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(g,t+.03);e.gain.exponentialRampToValueAtTime(.0008,t+d);o.connect(e).connect(mg);o.start(t);o.stop(t+d+.1)}
+function chord(){}
+function synthStart(){if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();mg=ac.createGain();mg.gain.value=.5;const dl=ac.createDelay();dl.delayTime.value=.35;const fb=ac.createGain();fb.gain.value=.35;mg.connect(dl);dl.connect(fb).connect(dl);dl.connect(ac.destination);mg.connect(ac.destination)}
+ ac.resume();clearInterval(timer);const q=.62;timer=setInterval(()=>{const t=ac.currentTime+.05,ch=CH[Math.floor(step/8)%4],k=step%8;
+ if(k==0){pluck(ch[0]-24,t,3.6,.22);pluck(ch[0]-12,t,3.4,.12)}
+ pluck(ch[[0,1,2,3,2,1,2,3][k]]+12,t,1.8,.11);
+ if(k==4&&step%16<8)pluck(ch[3]+19,t,2.2,.05);step++},q*1000/1.4)}
+$('#mbtn').onclick=()=>{const a=$('#aud'),b=$('#mbtn'),m=$('#mp');
+ if(playing){a.pause();clearInterval(timer);if(ac)ac.suspend();playing=0;b.textContent='▶';m.classList.remove('on');$('#mt').textContent='Putar musik';return}
+ const go=()=>{playing=1;b.textContent='❚❚';m.classList.add('on');$('#mt').textContent='Sedang diputar'};
+ if(useSynth){synthStart();go();return}
+ a.play().then(go).catch(()=>{useSynth=1;synthStart();go()})};
+</script></body></html>

@@ -1,0 +1,5 @@
+CARA PAKAI
+1. Ekstrak zip ini, lalu buka index.html di browser HP/laptop (atau upload folder ke Netlify/GitHub Pages agar bisa dikirim lewat link).
+2. Foto: ketuk kotak "Tambah foto" di Galeri Kenangan, tulis cerita & tanggal langsung di polaroid (tersimpan otomatis di browser).
+3. Tanggal jadian: atur di halaman Waktu Cinta.
+4. Musik: secara bawaan memutar melodi piano lembut buatan sendiri. Mau lagu instrumental pilihanmu? Taruh file bernama musik.mp3 di folder yang sama dengan index.html.
